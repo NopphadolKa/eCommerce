@@ -5,7 +5,7 @@ const router = express.Router()
 // import controller
 const { getOrderAdmin, changeOrderStatus } = require('../controllers/admin')
 
-
+// http:localhos5001/api/admin/order-satus
 router.put('/admin/order-status', authCheck, changeOrderStatus)
 router.get('/admin/orders', authCheck, getOrderAdmin)
 

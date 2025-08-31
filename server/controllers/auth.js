@@ -82,11 +82,22 @@ exports.login = async (req, res) => {
 };
 
 exports.currentUser = async (req, res) => {
-  //code
-  try {
-    res.send("Hello currentUser In controller");
-  } catch (err) {
-    console.log(err);
-    res.status(500).json({ message: "Server Error In currentUser" });
-  }
-};
+    try {
+        //code
+        res.send("Hellow currentUser")
+        // const user = await prisma.user.findFirst({
+        //     where: { email: req.user.email },
+        //     select: {
+        //         id: true,
+        //         email: true,
+        //         name: true,
+        //         role: true
+        //     }
+        // })
+        // res.json({ user })
+    } catch (err) {
+        //err
+        console.log(err)
+        res.status(500).json({ message: 'Server Error' })
+    }
+}
